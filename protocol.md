@@ -6,7 +6,7 @@ This is the implemented browser–relay contract. A backend can use any language
 
 ### Mod integrations
 
-The built-in ETH, BTC and LTC profile below remains unchanged. [Mod manifests](#json-contract) add individually selected Ethereum sources and independent network block views. Ethereum wire IDs are scoped to the local mod id before reducing packets, so equal provider names do not combine inventories. Remote providers use credential-free browser requests. Cross-origin relays must allow the public frontend origin. Use a [trusted extension](#code-contract) for other transports, custom page formats or full service replacements.
+The built-in ETH, BTC and LTC profile below remains unchanged. [Bundled TypeScript extensions](https://github.com/txstreet/v3-frontend/blob/main/AGENTS.md#networks-and-providers) add individually selected Ethereum sources and independent network block views. Ethereum wire IDs are scoped to the local mod id before reducing packets, so equal provider names do not combine inventories. Remote providers use credential-free browser requests. Cross-origin relays must allow the public frontend origin. Extensions can also provide custom transports and service replacements.
 
 ### Try an alternative relay
 
